@@ -1,0 +1,15 @@
+{
+  "id": "paleta-2026-problem-57-unbounded-repair-spread",
+  "revision": 2,
+  "problem_ids": ["paleta-2026-problem-57-unbounded-repair-spread"],
+  "topic": "Paleta's unboundedness question on perfect-code repair costs",
+  "title": "Unbounded spread in perfect-code repair costs, answering Paleta's question",
+  "creators": [
+    {"name": "Haobo Ma", "affiliation": "ChronoAI Pte Ltd, Singapore"},
+    {"name": "Wenlin Zhang", "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"}
+  ],
+  "abstract": "We answer the unboundedness clause of Paleta's Problem 57 (arXiv:2611.41121v1, §6, p. 19) by constructing connected, fully edge-repairable quartic graphs on 5k vertices with spread 2k−2 for every integer k≥1. A code selecting one vertex per triangle can be repaired by changing at most one choice, whereas a failure incident to a code of connecting vertices forces replacement of the entire code. In each degree d≥4 the construction attains the maximum spread permitted by Paleta's regular-graph bounds at every order divisible by d+1.",
+  "summary": "The Lean declaration cyclic_family gives the quartic construction, its code classification and exact extrema. The declaration repair_spread_unbounded gives the existential unboundedness statement without a degree restriction. Written proofs establish the sharp spread in every degree d≥4, characterize worst cost two in regular graphs, and give exact costs for further failure models in the quartic family.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/4187b86801a4b743919648277e56bdce6f006bc7/D5/S3/Combinatorics/Graph/Domination/PaletaRepairSpread.lean"
+}

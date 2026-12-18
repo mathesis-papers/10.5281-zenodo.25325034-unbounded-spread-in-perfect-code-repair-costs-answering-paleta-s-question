@@ -1,0 +1,226 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:paleta-2026-problem-57-unbounded-repair-spread:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "4187b86801a4b743919648277e56bdce6f006bc7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4187b86801a4b743919648277e56bdce6f006bc7/D5/S3/Combinatorics/Graph/Domination/PaletaRepairSpread.lean"
+      },
+      "lineage": "collected:paleta-2026-problem-57-unbounded-repair-spread:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "paleta-2026-problem-57-unbounded-repair-spread",
+      "scope": "in_scope",
+      "statement": "For each $k\\ge1$, the graph $G_k$ is connected, $4$-regular, and fully\nedge-repairable. Its perfect codes are $B$, $C$, and the transversals.\nThe worst cost $R(G_k,D)$ is $2$ for each transversal and $2k$ for $B$ and $C$.\nIn particular $R_{\\min}(G_k)=2$, $R_{\\max}(G_k)=2k$, and the spread is $2k-2$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded spread in perfect-code repair costs, answering Paleta's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "paleta-2026-problem-57-unbounded-repair-spread"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:paleta-2026-problem-57-unbounded-repair-spread:2:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "4187b86801a4b743919648277e56bdce6f006bc7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4187b86801a4b743919648277e56bdce6f006bc7/D5/S3/Combinatorics/Graph/Domination/PaletaRepairSpread.lean"
+      },
+      "lineage": "collected:paleta-2026-problem-57-unbounded-repair-spread:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "paleta-2026-problem-57-unbounded-repair-spread",
+      "scope": "in_scope",
+      "statement": "For every integer $M\\ge0$ there is a connected fully edge-repairable quartic\ngraph of repair-cost spread greater than $M$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded spread in perfect-code repair costs, answering Paleta's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "paleta-2026-problem-57-unbounded-repair-spread"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:paleta-2026-problem-57-unbounded-repair-spread:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "4187b86801a4b743919648277e56bdce6f006bc7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4187b86801a4b743919648277e56bdce6f006bc7/D5/S3/Combinatorics/Graph/Domination/PaletaRepairSpread.lean"
+      },
+      "lineage": "collected:paleta-2026-problem-57-unbounded-repair-spread:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "paleta-2026-problem-57-unbounded-repair-spread",
+      "scope": "in_scope",
+      "statement": "For $d\\ge2$ and $k\\ge1$, the graph $G_{d,k}$ is connected, $d$-regular and\nfully edge-repairable on $(d+1)k$ vertices. The two connector codes have\nworst cost $2k$. The transversals have worst cost $2$ for $d\\ge4$ and\n$2k$ for $d=2,3$. For each $d\\ge4$, the spread $2k-2$ is maximum among\nfully edge-repairable $d$-regular graphs of that order.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded spread in perfect-code repair costs, answering Paleta's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "paleta-2026-problem-57-unbounded-repair-spread"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:paleta-2026-problem-57-unbounded-repair-spread:2:s4",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "4187b86801a4b743919648277e56bdce6f006bc7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4187b86801a4b743919648277e56bdce6f006bc7/D5/S3/Combinatorics/Graph/Domination/PaletaRepairSpread.lean"
+      },
+      "lineage": "collected:paleta-2026-problem-57-unbounded-repair-spread:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "paleta-2026-problem-57-unbounded-repair-spread",
+      "scope": "in_scope",
+      "statement": "Let $G$ be a finite $d$-regular graph with an edge, $d\\ge2$, and let $D$\nbe a perfect code. Then $R(G,D)=2$ if and only if every vertex of $D$\nhas at least two other vertices with the same closed neighborhood.\nIn particular, the finite extrema are both $2$ exactly when this condition\nholds for every perfect code of $G$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded spread in perfect-code repair costs, answering Paleta's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "paleta-2026-problem-57-unbounded-repair-spread"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:paleta-2026-problem-57-unbounded-repair-spread:2:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "4187b86801a4b743919648277e56bdce6f006bc7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4187b86801a4b743919648277e56bdce6f006bc7/D5/S3/Combinatorics/Graph/Domination/PaletaRepairSpread.lean"
+      },
+      "lineage": "collected:paleta-2026-problem-57-unbounded-repair-spread:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "paleta-2026-problem-57-unbounded-repair-spread",
+      "scope": "in_scope",
+      "statement": "The graph $G_k$ is fully repairable under two simultaneous edge failures.\nThe worst cost over pairs of failed edges is $2k$ for every initial code.\nSome three-edge deletion leaves $G_k$ without a perfect code.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded spread in perfect-code repair costs, answering Paleta's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "paleta-2026-problem-57-unbounded-repair-spread"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s6",
+      "contributor": null,
+      "identity": "collected:paleta-2026-problem-57-unbounded-repair-spread:2:s6",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "4187b86801a4b743919648277e56bdce6f006bc7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/4187b86801a4b743919648277e56bdce6f006bc7/D5/S3/Combinatorics/Graph/Domination/PaletaRepairSpread.lean"
+      },
+      "lineage": "collected:paleta-2026-problem-57-unbounded-repair-spread:s6",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "paleta-2026-problem-57-unbounded-repair-spread",
+      "scope": "in_scope",
+      "statement": "Every single-edge insertion and single-vertex deletion in $G_k$ is\nrepairable. For $k\\ge2$, the worst insertion cost is $4$ for a\ntransversal and $2k$ for a connector code. The worst vertex-deletion\ncost on the surviving vertices is $1$ and $2k-1$, respectively, for\nevery $k\\ge1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Unbounded spread in perfect-code repair costs, answering Paleta's question",
+      "toolchain": null,
+      "version": 2,
+      "work": "paleta-2026-problem-57-unbounded-repair-spread"
+    }
+  ]
+}

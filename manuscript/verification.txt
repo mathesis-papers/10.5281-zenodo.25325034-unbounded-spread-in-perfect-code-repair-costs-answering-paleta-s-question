@@ -1,0 +1,4 @@
+Single-edge deletions: degrees 2–7 and k=1–4; 24 graphs, 830 deletions, 252328 initial-code costs.
+Two-edge deletions in degree four: k=1–4; 1450 deletion pairs, 79670 initial-code costs.
+One irreparable three-edge deletion in each quartic graph, k=1–4.
+Quartic graphs, k=1–4: 250 single-edge insertions and 50 single-vertex deletions.

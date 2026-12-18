@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 66757,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "87989630df0be08abc0579a540d723ad3d3aa67e86882db9a9efd6b701467124",
+      "sha256": "87989630df0be08abc0579a540d723ad3d3aa67e86882db9a9efd6b701467124"
+    },
+    "source": {
+      "bytes": 9728,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "768a051c101d5af91a79dfc821099bc31309c33042f7fba61f38b5577eb90264",
+      "sha256": "768a051c101d5af91a79dfc821099bc31309c33042f7fba61f38b5577eb90264"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer the unboundedness clause of Paleta's Problem 57 (arXiv:2611.41121v1, §6, p. 19) by constructing connected, fully edge-repairable quartic graphs on 5k vertices with spread 2k−2 for every integer k≥1. A code selecting one vertex per triangle can be repaired by changing at most one choice, whereas a failure incident to a code of connecting vertices forces replacement of the entire code. In each degree d≥4 the construction attains the maximum spread permitted by Paleta's regular-graph bounds at every order divisible by d+1.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": "10.5281/zenodo.25325034",
+    "current_version": 2,
+    "doi": "10.5281/zenodo.25325035",
+    "kind": "note",
+    "lean_source": {
+      "revision": "4187b86801a4b743919648277e56bdce6f006bc7",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/4187b86801a4b743919648277e56bdce6f006bc7/D5/S3/Combinatorics/Graph/Domination/PaletaRepairSpread.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 66757,
+      "sha256": "87989630df0be08abc0579a540d723ad3d3aa67e86882db9a9efd6b701467124",
+      "url": "/api/v1/collected-papers/paleta-2026-problem-57-unbounded-repair-spread/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-17T15:43:07.349027402Z",
+    "record": "paleta-2026-problem-57-unbounded-repair-spread",
+    "repository_name": "10.5281-zenodo.25325034-unbounded-spread-in-perfect-code-repair-costs-answering-paleta-s-question",
+    "source": {
+      "bytes": 9728,
+      "sha256": "768a051c101d5af91a79dfc821099bc31309c33042f7fba61f38b5577eb90264",
+      "url": "/api/v1/collected-papers/paleta-2026-problem-57-unbounded-repair-spread/files/source?version=2"
+    },
+    "title": "Unbounded spread in perfect-code repair costs, answering Paleta's question",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-17T15:43:07.349027402Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "paleta-2026-problem-57-unbounded-repair-spread"
+  }
+}
